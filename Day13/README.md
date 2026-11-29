@@ -43,4 +43,34 @@ A simple Employee Management System built using Laravel. This project demonstrat
    cp .env.example .env
    ```
 
-5. Generate
+5. Generate the application key:
+
+   ```bash
+   php artisan key:generate
+   ```
+
+6. Run database migrations:
+
+   ```bash
+   php artisan migrate
+   ```
+
+7. Start the development server:
+
+   ```bash
+   php artisan serve
+   ```
+
+8. Open `http://127.0.0.1:8000/employees`.
+
+## Learning Outcomes
+
+- Understood Laravel MVC architecture.
+- Learned routes and controllers.
+- Created models and database migrations.
+- Implemented employee create, read, and update operations.
+- Applied server-side form validation.
+
+## Project Status
+
+Completed - Day 13 of the 20-Day Web Development Training.
