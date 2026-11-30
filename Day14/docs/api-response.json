@@ -1,0 +1,20 @@
+
+{
+  "current_page": 1,
+  "data": [
+    {
+      "id": 22,
+      "name": "Amit Patil",
+      "email": "amit.patil.day14@example.com",
+      "designation": "Backend Developer",
+      "department_id": 1,
+      "department": {
+        "id": 1,
+        "name": "IT",
+        "location": "Amravati"
+      }
+    }
+  ],
+  "per_page": 5,
+  "total": 21
+}
