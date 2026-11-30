@@ -1,0 +1,18 @@
+<div class="employee-page">
+  <div class="page-header">
+    <div>
+      <h1>Employee Management</h1>
+      <p>Manage and view your team members</p>
+    </div>
+
+    <div class="employee-count">
+      Total Employees: {{ employees.length }}
+    </div>
+  </div>
+
+  <div class="employee-grid">
+    @for (employee of employees; track employee.id) {
+      <app-employee-card [employee]="employee"></app-employee-card>
+    }
+  </div>
+</div>
