@@ -1,0 +1,39 @@
+<section class="employee-section">
+  <div class="page-heading">
+    <div>
+      <h1>Employee Directory</h1>
+      <p>Manage and view all registered employees.</p>
+    </div>
+
+    <span class="employee-count">
+      {{ employees.length }} Employees
+    </span>
+  </div>
+
+  <div class="employee-grid">
+    @for (employee of employees; track employee.id) {
+      <article class="employee-card">
+        <div class="employee-avatar">
+          {{ employee.name.charAt(0) }}
+        </div>
+
+        <div class="employee-info">
+          <h2>{{ employee.name }}</h2>
+          <p class="designation">{{ employee.designation }}</p>
+          <p>{{ employee.department }} Department</p>
+          <p>{{ employee.location }}</p>
+        </div>
+
+        <a
+          class="details-link"
+          [routerLink]="['/employees', employee.id]"
+          [attr.aria-label]="'View details for ' + employee.name"
+        >
+          View Details →
+        </a>
+      </article>
+    } @empty {
+      <p>No employees found.</p>
+    }
+  </div>
+</section>

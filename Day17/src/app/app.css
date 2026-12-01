@@ -1,0 +1,92 @@
+:host {
+  display: block;
+  min-height: 100vh;
+}
+
+.app-header {
+  background: #172554;
+  color: white;
+  padding: 18px 6%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.brand-icon {
+  width: 42px;
+  height: 42px;
+  background: #2563eb;
+  border-radius: 10px;
+  display: grid;
+  place-items: center;
+  font-size: 22px;
+  font-weight: bold;
+}
+
+.brand h2 {
+  margin: 0;
+  font-size: 20px;
+}
+
+.brand span {
+  color: #cbd5e1;
+  font-size: 12px;
+}
+
+.app-header nav {
+  display: flex;
+  align-items: center;
+  gap: 22px;
+}
+
+.app-header nav a {
+  color: white;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.app-header nav a:hover,
+.app-header nav a.active {
+  color: #93c5fd;
+}
+
+.day-badge {
+  background: #1e40af;
+  padding: 8px 12px;
+  border-radius: 20px;
+  font-size: 12px;
+}
+
+main {
+  min-height: calc(100vh - 145px);
+}
+
+footer {
+  background: #172554;
+  color: #cbd5e1;
+  text-align: center;
+  padding: 15px;
+  font-size: 13px;
+}
+
+footer p {
+  margin: 0;
+}
+
+@media (max-width: 600px) {
+  .app-header {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .app-header nav {
+    flex-wrap: wrap;
+  }
+}

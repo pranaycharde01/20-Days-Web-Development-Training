@@ -1,0 +1,97 @@
+.detail-section {
+  max-width: 800px;
+  margin: 50px auto;
+  padding: 0 24px;
+}
+
+.detail-card {
+  background: white;
+  border: 1px solid #e2e8f0;
+  border-radius: 16px;
+  padding: 35px;
+  box-shadow: 0 5px 20px rgba(15, 23, 42, 0.06);
+}
+
+.back-link {
+  display: inline-block;
+  color: #2563eb;
+  text-decoration: none;
+  font-weight: 600;
+  margin-bottom: 30px;
+}
+
+.detail-avatar {
+  width: 75px;
+  height: 75px;
+  display: grid;
+  place-items: center;
+  background: #dbeafe;
+  color: #1d4ed8;
+  border-radius: 50%;
+  font-size: 30px;
+  font-weight: 700;
+}
+
+.detail-card h1 {
+  color: #172554;
+  margin: 18px 0 6px;
+  font-size: 28px;
+}
+
+.designation {
+  color: #2563eb;
+  font-weight: 600;
+  margin-bottom: 30px;
+}
+
+.detail-information {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+}
+
+.detail-item {
+  background: #f8fafc;
+  padding: 18px;
+  border-radius: 10px;
+  overflow-wrap: anywhere;
+}
+
+.detail-item span {
+  display: block;
+  color: #64748b;
+  font-size: 13px;
+  margin-bottom: 8px;
+}
+
+.detail-item strong {
+  color: #172554;
+}
+
+.not-found {
+  text-align: center;
+  background: white;
+  padding: 40px;
+  border-radius: 14px;
+}
+
+.not-found a {
+  color: #2563eb;
+  font-weight: 600;
+}
+
+.back-link:focus-visible,
+.not-found a:focus-visible {
+  outline: 3px solid #2563eb;
+  outline-offset: 4px;
+}
+
+@media (max-width: 600px) {
+  .detail-information {
+    grid-template-columns: 1fr;
+  }
+
+  .detail-card {
+    padding: 24px;
+  }
+}
