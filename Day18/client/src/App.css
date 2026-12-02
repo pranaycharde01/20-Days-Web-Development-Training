@@ -687,3 +687,8 @@ button {
     justify-content: space-between;
   }
 }
+.welcome h1 {
+  color: #3d3e40;
+  font-weight: 700;
+  opacity: 1;
+}
