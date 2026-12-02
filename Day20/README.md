@@ -115,11 +115,14 @@ Health check: `/api/health`
 
 EmployeeHub is deployed as a full-stack web application.
 
-- **Live Frontend:** [Add deployed frontend URL]
-- **Backend API:** [Add deployed backend URL]
-- **Database:** Hosted PostgreSQL database.
+- **Live Frontend (Vercel):** https://20-days-web-development-training-b3.vercel.app/
+- **Backend API (Render):** https://employeehub-api-so60.onrender.com/api
+- **API Health Check:** https://employeehub-api-so60.onrender.com/api/health
+- **Database:** Neon PostgreSQL (Hosted Database)
 
-The deployed frontend communicates with the backend API using environment configuration. The backend connects to the hosted PostgreSQL database.
+The deployed frontend communicates with the backend API using environment configuration. The backend connects to the hosted Neon PostgreSQL database through a secure connection string configured in Render environment variables.
+
+Sensitive credentials and database connection details are not included in the source code.
 
 ## 9. Security and Known Limitations
 
