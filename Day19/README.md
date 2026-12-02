@@ -1,5 +1,9 @@
 # Day 19: Hardening, Documentation, and Deployment Basics
 
+## Live Demo
+
+**EmployeeHub – Live Website:** https://20-days-web-development-training-b3.vercel.app/
+
 ## 1. Overview
 
 **Project:** EmployeeHub – Employee Management System
