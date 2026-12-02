@@ -4,6 +4,10 @@ EmployeeHub is a responsive full-stack employee management application built usi
 
 It allows users to create, view, update, delete, search, and paginate employee records.
 
+## Live Demo
+
+**EmployeeHub – Live Website:** https://20-days-web-development-training-b3.vercel.app/
+
 ## Features
 
 - Employee CRUD operations (Create, Read, Update, Delete)
