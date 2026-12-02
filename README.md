@@ -63,6 +63,10 @@ The training progresses from frontend fundamentals to backend development, datab
 
 As part of the training, I developed **EmployeeHub**, a full-stack employee management application.
 
+## Live Demo
+
+**EmployeeHub – Live Website:** https://20-days-web-development-training-b3.vercel.app/
+
 ### Technology Used
 
 - React.js
