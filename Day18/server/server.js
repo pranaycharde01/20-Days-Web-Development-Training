@@ -20,9 +20,29 @@ const app = express();
 const PORT = process.env.PORT || 5000;
 
 // CORS configuration
+const allowedOrigins = [
+  process.env.CLIENT_ORIGIN,
+  "http://localhost:5173",
+  "https://20-days-web-development-training-b3.vercel.app",
+].filter(Boolean);
+
+// Allow Vercel deployment and preview URLs for this project
+const vercelDeploymentPattern =
+  /^https:\/\/20-days-web-development-training-b3b9-[a-z0-9-]+-pranaycharde01\.vercel\.app$/;
+
 app.use(
   cors({
-    origin: process.env.CLIENT_ORIGIN || "http://localhost:5173",
+    origin: (origin, callback) => {
+      if (
+        !origin ||
+        allowedOrigins.includes(origin) ||
+        vercelDeploymentPattern.test(origin)
+      ) {
+        callback(null, true);
+      } else {
+        callback(new Error(`Not allowed by CORS: ${origin}`));
+      }
+    },
     methods: ["GET", "POST", "PUT", "DELETE"],
     allowedHeaders: ["Content-Type"],
   })
